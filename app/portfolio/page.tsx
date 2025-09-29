@@ -2,7 +2,7 @@ import React from 'react'
 
 const page = () => {
   return (
-    <div>portfolio</div>
+    <div>Portfolio are showing here</div>
   )
 }
 

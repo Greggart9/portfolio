@@ -3,7 +3,7 @@ import RotatingTitle from './rotatingTitle';
 
 const sidebar = () => {
    return (
-     <aside className="h-screen w-84 bg-blue-900 text-white flex flex-col pl-16 pt-16 p-4">
+     <aside className="h-screen w-84 bg-[#232b41] text-white flex flex-col pl-16 pt-16 p-4">
 
       {/* PROFILE */}
       <div className='flex items-center gap-4 mb-8'>
@@ -21,7 +21,7 @@ const sidebar = () => {
       </div>
 
       {/* NAVIGATION */}
-      <nav className="flex flex-col mt-16 gap-2">
+      <nav className="flex flex-col mt-8 gap-2">
         <a href="/" className="hover:bg-gray-700 p-2 rounded">Home</a>
         <a href="/portfolio" className="hover:bg-gray-700 p-2 rounded">Portfolio</a>
         <a href="/portfolio-alt" className="hover:bg-gray-700 p-2 rounded">Portfolio Alt</a>
@@ -33,7 +33,7 @@ const sidebar = () => {
 
 
       {/* BOTTOM */}
-      <div className='flex mt-25 items-center gap-4 mb-8'>
+      <div className='flex mt-32 items-center gap-4 mb-8'>
         <img
           src="/image/img.png"
           alt="My Profile"

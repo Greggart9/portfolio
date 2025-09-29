@@ -27,10 +27,12 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex`}>
         {/* Sidebar stays fixed */}
-        <Sidebar />
+        <div className="fixed top-0 left-0 h-screen">
+          <Sidebar />
+        </div>
 
         {/* Main content is pushed to the right */}
-        <main className="flex-1 p-6 bg-gray-100 min-h-screen">
+        <main className="flex-1 ml-84 bg-gray-100 min-h-screen">
           {children}
         </main>
       </body>
