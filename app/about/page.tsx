@@ -6,7 +6,7 @@ import { FaSpotify } from "react-icons/fa";
 
 const page = () => {
   return (
-    <div className="h-screen grid md:grid-cols-[40%_60%] bg-[#0a0f1c] text-white overflow-hidden p-10">
+    <div className="h-screen grid md:grid-cols-[40%_60%] bg-[#0a0f1c] overflow-hidden p-10">
       {/* LEFT COLUMN */}
       <div className="overflow-y-auto ">
         <Image
@@ -19,7 +19,7 @@ const page = () => {
 
         <div className="mt-6 text-center md:text-left">
           <p className="text-gray-400 text-sm">Who I am?</p>
-          <h1 className="text-2xl font-bold">Greggart9</h1>
+          <h1 className="text-2xl font-bold text-white">Greggart9</h1>
           <p className="text-gray-300 max-w-sm leading-8 mt-4">
             Originally from Nigeria, Greggart9 is not just a web developer but
             also a designer and creative thinker. With a background in building
@@ -61,7 +61,7 @@ const page = () => {
 
       {/* RIGHT COLUMN */}
       <div className="px-10 py-8 overflow-y-auto">
-        <h2 className="text-xl font-bold leading-relaxed">
+        <h2 className="text-xl text-white font-bold leading-relaxed">
           Full-Stack Creative | Web Developer, Graphic Designer & Virtual
           Assistant
         </h2>
@@ -84,7 +84,7 @@ const page = () => {
         </p>
 
         <div className="p-4 bg-gray-800 rounded-lg mt-6">
-          <h3 className="font-semibold">Skills to Add:</h3>
+          <h3 className="font-semibold text-white">Skills to Add:</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-gray-300">
             <li>Web Development (React, Next.js, Node.js, HTML, CSS, JS)</li>
             <li>WordPress / Elementor</li>

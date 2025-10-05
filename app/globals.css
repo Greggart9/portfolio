@@ -24,3 +24,39 @@ body {
   color: var(--foreground);
   font-family: Inter, Inter Placeholder, sans-serif;
 }
+
+.star-bg {
+  position: relative;
+  background: radial-gradient(circle, #2c3a54, #141c2e);; /* dark background */
+  overflow: hidden;
+}
+
+.star-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(2px 2px at 20px 30px, white, transparent),
+              radial-gradient(2px 2px at 40px 70px, white, transparent),
+              radial-gradient(2px 2px at 90px 40px, white, transparent),
+              radial-gradient(2px 2px at 130px 80px, white, transparent),
+              radial-gradient(2px 2px at 160px 120px, white, transparent),
+              radial-gradient(2px 2px at 200px 150px, white, transparent);
+  background-size: 200px 200px;
+  animation: move-stars 60s linear infinite;
+  z-index: 0;
+  pointer-events: none; /* ✅ allows clicks on menu */
+}
+
+@keyframes move-stars {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-200px); }
+}
+
+/* Sidebar content stays on top */
+.star-bg > * {
+  position: relative;
+  z-index: 1;
+}
