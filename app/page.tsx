@@ -8,11 +8,16 @@ import { FaSpotify } from "react-icons/fa";
 import portfolioData from "./data/portfolioData";
 import PortfolioCard from "./components/portfolioCard";
 import { use } from "react";
+import React, { useState } from "react";
+import { AnimatePresence } from "framer-motion";
+import PortfolioDetail from "./components/portfolioDetail";
 
 
 export default function HomePage() {
 
   const recentProjects = portfolioData.slice(0, 6);
+  type Project = typeof portfolioData[number];
+  const [activeProject, setActiveProject] = useState<Project | null>(null);
   return (
     <>
         <div className="h-screen grid md:grid-cols-[27%_73%] bg-[#0a0f1c] overflow-hidden p-6">
@@ -67,15 +72,34 @@ export default function HomePage() {
               {/* RIGHT COLUMN */}
               <div className="px-10 py-8 overflow-y-auto">
 
-                {/* Portfolio Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                {recentProjects.map((project) => (
-                  <PortfolioCard key={project.id} {...project} onClick={() => {}} />
-                ))}
+
+                   {/* Portfolio Grid */}
+              <div>
+
+                <h2 className="text-2xl font-bold text-white mb-1">Recent Projects</h2>
+                <p className="text-white mb-6 font-normal">Take a look at the stuff I've been working on recently. I'm editable from the template options</p>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                      {recentProjects.map((project) => (
+                        <PortfolioCard key={project.id} {...project} onClick={() => setActiveProject(project)} />
+                      ))}
+                    </div>
+                    {/* Expanded Detail Modal */}
+                    <AnimatePresence>
+                      {activeProject && (
+                        <PortfolioDetail
+                          project={activeProject}
+                          onClose={() => setActiveProject(null)}
+                        />
+                      )}
+                    </AnimatePresence>
+              </div>
+               
+               {/* Recent Blogs */}
+              <div>
+
               </div>
 
-              {/* Recent Blogs */}
-              
+
 
                 </div>
             </div>

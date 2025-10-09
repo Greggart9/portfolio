@@ -50,7 +50,7 @@ const page = () => {
             <FaSpotify size={20} />
           </a>
           <a
-            href="https://x.com"
+            href="https://x.com/Oluwad_amilare"
             target="_blank"
             className="text-black hover:text-white  bg-blue-100 py-2 px-8 rounded"
           >
