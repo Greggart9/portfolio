@@ -27,7 +27,8 @@ body {
 
 .star-bg {
   position: relative;
-  background: radial-gradient(circle, #2c3a54, #141c2e);; /* dark background */
+  background: radial-gradient(circle, #1b283f, #131c33);; /* dark background */
+  
   overflow: hidden;
 }
 

@@ -21,19 +21,20 @@ const sidebar = () => {
       </div>
 
       {/* NAVIGATION */}
-      <nav className="flex flex-col mt-8 gap-2">
-        <a href="/" className="hover:bg-gray-700 p-2 rounded">Home</a>
-        <a href="/portfolio" className="hover:bg-gray-700 p-2 rounded">Portfolio</a>
-        <a href="/portfolio-alt" className="hover:bg-gray-700 p-2 rounded">Portfolio Alt</a>
-        <a href="/photo" className="hover:bg-gray-700 p-2 rounded">Photos</a>
-        <a href="/about" className="hover:bg-gray-700 p-2 rounded">About</a>
-        <a href="/contact" className="hover:bg-gray-700 p-2 rounded">Contact</a>
+      <nav className="flex flex-col text-sm font-semibold text-gray-400 mt-8 gap-2">
+        <a href="/" className="hover:text-white p-2 rounded ">Home</a>
+        <a href="/portfolio" className="hover:text-white p-2 rounded">Portfolio</a>
+        <a href="/portfolio-alt" className="hover:text-white p-2 rounded">Portfolio Alt</a>
+        <a href="/photo" className="hover:text-white p-2 rounded">Photos</a>
+        <a href="/bookmarks" className="hover:text-white p-2 rounded">Bookmarks</a>
+        <a href="/about" className="hover:text-white p-2 rounded">About</a>
+        <a href="/contact" className="hover:text-white p-2 rounded">Contact</a>
       </nav>
 
 
 
       {/* BOTTOM */}
-      <div className='flex mt-32 items-center gap-4 mb-8'>
+      <div className='flex mt-32  items-center gap-4 mb-8'>
         <img
           src="/image/img.png"
           alt="My Profile"
@@ -42,8 +43,8 @@ const sidebar = () => {
           className="rounded-full object-cover"
         />
         <span>
-          <h2 className="text-l font-bold">path 2025</h2>
-          <p>by <span className='font-bold'>Greggart9</span></p>
+          <p className="text-xm font-bold">path 2025</p>
+          <p>by <span className='font-bold text-xm'>Greggart9</span></p>
         </span>
       </div>
     </aside>

@@ -8,7 +8,7 @@ const page = () => {
   return (
     <div className="h-screen grid md:grid-cols-[40%_60%] bg-[#0a0f1c] overflow-hidden p-10">
       {/* LEFT COLUMN */}
-      <div className="overflow-y-auto ">
+      <div className="overflow-y-auto">
         <Image
           src="/image/pfp.png"
           alt="Profile picture"
@@ -84,7 +84,7 @@ const page = () => {
         </p>
 
         <div className="p-4 bg-gray-800 rounded-lg mt-6">
-          <h3 className="font-semibold text-white">Skills to Add:</h3>
+          <h3 className="font-semibold text-white ">Skills to Add:</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-gray-300">
             <li>Web Development (React, Next.js, Node.js, HTML, CSS, JS)</li>
             <li>WordPress / Elementor</li>

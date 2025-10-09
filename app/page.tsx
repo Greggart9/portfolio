@@ -1,11 +1,84 @@
+"use client";
+
 import Sidebar from "./components/sidebar";
+import Image from "next/image";
+import { FaApple } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
+import { FaSpotify } from "react-icons/fa";
+import portfolioData from "./data/portfolioData";
+import PortfolioCard from "./components/portfolioCard";
+import { use } from "react";
+
 
 export default function HomePage() {
+
+  const recentProjects = portfolioData.slice(0, 6);
   return (
     <>
-      <main className="p-8 bg-[#0a0f1c] h-screen text-white">
-        <h2 className="text-2xl font-semibold">Welcome to my portfolio</h2>
-      </main>
+        <div className="h-screen grid md:grid-cols-[27%_73%] bg-[#0a0f1c] overflow-hidden p-6">
+              {/* LEFT COLUMN */}
+              <div className="overflow-y-auto flex flex-col mt-10 items-center border-r-1 pr-4 border-gray-700">
+                <Image
+                  src="/image/pfp.png"
+                  alt="Profile picture"
+                  width={250}
+                  height={800}
+                  className="rounded-2xl object-cover"
+                />
+        
+                <div className="mt-6 text-center px-5 md:text-left">
+                  <p className="text-gray-400 text-xs">Howdy! I'm Greggart9</p>
+                  <h1 className="text-xl font-bold text-white">Greggart9</h1>
+                  <p className="text-gray-300 max-w-sm leading-8 mt-4">
+                      I'm an independent product designer with over a decade of experience
+                       creating engaging app interfaces as a digital wanderer on the internet.
+                  </p>
+                </div>
+        
+                {/* Social icons */}
+                <div className=" flex mt-25 gap-4 justify-center md:justify-start">
+                  <a
+                    href="https://apple.com"
+                    target="_blank"
+                    className="text-red-600 hover:text-white bg-blue-100 py-2 px-6 rounded"
+                  >
+                    <FaApple size={20} />   
+                  </a>
+                  <a
+                    href="https://spotify.com"
+                    target="_blank"
+                    className="text-green-400 hover:text-white  bg-blue-100 py-2 px-6 rounded"
+                  >
+                    <FaSpotify size={20} />
+                  </a>
+                  <a
+                    href="https://x.com"
+                    target="_blank"
+                    className="text-black hover:text-white  bg-blue-100 py-2 px-6 rounded"
+                  >
+                    <FaXTwitter size={20} />
+                  </a>
+                </div>
+              </div>
+        
+
+
+
+              {/* RIGHT COLUMN */}
+              <div className="px-10 py-8 overflow-y-auto">
+
+                {/* Portfolio Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                {recentProjects.map((project) => (
+                  <PortfolioCard key={project.id} {...project} onClick={() => {}} />
+                ))}
+              </div>
+
+              {/* Recent Blogs */}
+              
+
+                </div>
+            </div>
     </>
   );
 }
