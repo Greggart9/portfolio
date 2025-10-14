@@ -11,11 +11,16 @@ import { use } from "react";
 import React, { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import PortfolioDetail from "./components/portfolioDetail";
+import BookmarkCard from "./components/bookmarkCard";
+import bookmarkData from "./data/bookmarkData";
 
 
 export default function HomePage() {
 
   const recentProjects = portfolioData.slice(0, 6);
+  const recentBookmarks = bookmarkData.slice(0, 5);
+
+
   type Project = typeof portfolioData[number];
   const [activeProject, setActiveProject] = useState<Project | null>(null);
   return (
@@ -67,17 +72,15 @@ export default function HomePage() {
               </div>
         
 
-
-
               {/* RIGHT COLUMN */}
-              <div className="px-10 py-8 overflow-y-auto">
+              <div className=" py-8 overflow-y-auto">
 
 
                    {/* Portfolio Grid */}
-              <div>
+              <div className="px-10">
 
-                <h2 className="text-2xl font-bold text-white mb-1">Recent Projects</h2>
-                <p className="text-white mb-6 font-normal">Take a look at the stuff I've been working on recently. I'm editable from the template options</p>
+                <h2 className="text-xl font-bold text-white mb-1">Recent Projects</h2>
+                <p className="text-white mb-6 text-sm font-normal">Take a look at the stuff I've been working on recently. I'm editable from the template options</p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                       {recentProjects.map((project) => (
                         <PortfolioCard key={project.id} {...project} onClick={() => setActiveProject(project)} />
@@ -95,8 +98,14 @@ export default function HomePage() {
               </div>
                
                {/* Recent Blogs */}
-              <div>
-
+              <div className="border-t border-gray-700 mt-16 pt-14">
+                <section className="">
+                <h2 className="text-xl px-12 font-bold text-white mb-1">Recent Bookmarks</h2>
+                <p className="text-white px-12 text-sm mb-6 font-normal">I enjoy browsing miscellaneous content on the internet that I believe would also appeal to my followers.</p>
+                  {recentBookmarks.map((item, i) => (
+                    <BookmarkCard key={i} {...item} />
+                  ))}
+                </section>
               </div>
 
 

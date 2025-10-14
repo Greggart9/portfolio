@@ -1,25 +1,42 @@
+"use client";
 import Link from "next/link";
 import React from "react";
 import { FaBookmark } from "react-icons/fa";
 
-const BookmarkCard = () => {
+interface BookmarkCardProps {
+  title: string;
+  description: string;
+  category: string;
+  href: string;
+}
+
+const BookmarkCard: React.FC<BookmarkCardProps> = ({
+  title,
+  description,
+  category,
+  href,
+}) => {
   return (
     <Link
-      href="/branding"
-      className="flex items-center justify-between w-full hover:bg-[#07127726] transition-colors p-3 px-12 text-gray-400 hover:text-white"
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex items-center justify-between w-full hover:bg-[#07127726] transition-colors p-4 px-12 text-gray-400 hover:text-white"
     >
-      
+      {/* LEFT SIDE */}
       <div className="flex items-center gap-3">
-        <FaBookmark size={15} className="text-blue-400" />
-        <span>
-          <h2 className="font-semibold text-sm hover:text-blue-500 text-white">Shaper v2</h2>
-          <p className="text-xs text-gray-500">
-            Generative Design Tool for UI Interfaces.
-          </p>
-        </span>
+        <FaBookmark size={15} className="text-blue-400 flex-shrink-0" />
+        <div>
+          <h2 className="font-semibold text-[13px] text-white hover:text-blue-500">
+            {title}
+          </h2>
+          <p className="text-xs text-gray-500">{description}</p>
+        </div>
       </div>
-      <span className="text-xs px-2 py-[2px] rounded-md  text-gray-400 hover:text-white transition-colors">
-        Branding
+
+      {/* RIGHT SIDE - CATEGORY */}
+      <span className="text-xs px-2 py-[2px] rounded-md text-gray-400 hover:text-white transition-colors">
+        {category}
       </span>
     </Link>
   );
