@@ -1,4 +1,6 @@
 import React from 'react'
+import { RiHomeLine } from "react-icons/ri";
+import { PiBookmarkBold } from "react-icons/pi";
 import RotatingTitle from './rotatingTitle';
 
 const sidebar = () => {
@@ -22,11 +24,25 @@ const sidebar = () => {
 
       {/* NAVIGATION */}
       <nav className="flex flex-col text-sm font-semibold text-gray-400 mt-8 gap-2">
-        <a href="/" className="hover:text-white p-2 rounded ">Home</a>
-        <a href="/portfolio" className="hover:text-white p-2 rounded">Portfolio</a>
+        <a href="/" className="hover:text-white flex items-center text-center p-2 rounded ">
+          <RiHomeLine size={20} className="inline flex-shrink-0 mr-2" />
+          <p>Home</p>
+        </a>
+
+        <a href="/portfolio" className="hover:text-white flex items-center text-center p-2 rounded">
+        <PiBookmarkBold size={20} className="inline  flex-shrink-0 mr-2" />
+        <p>Portfolio</p>
+        </a>
+        
         <a href="/portfolio-alt" className="hover:text-white p-2 rounded">Portfolio Alt</a>
         <a href="/photo" className="hover:text-white p-2 rounded">Photos</a>
-        <a href="/bookmarks" className="hover:text-white p-2 rounded">Bookmarks</a>
+
+        {/* Bookmark */}
+        <a href="/bookmarks" className="hover:text-white flex items-center text-center p-2 rounded">
+        <PiBookmarkBold size={20} className="inline flex-shrink-0 mr-2" />
+        <p>Bookmarks</p>
+        </a>
+
         <a href="/about" className="hover:text-white p-2 rounded">About</a>
         <a href="/contact" className="hover:text-white p-2 rounded">Contact</a>
       </nav>

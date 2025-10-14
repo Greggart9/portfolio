@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import React from "react";
-import { FaBookmark } from "react-icons/fa";
+import { BiBookmark } from "react-icons/bi";
 
 interface BookmarkCardProps {
   title: string;
@@ -25,7 +25,7 @@ const BookmarkCard: React.FC<BookmarkCardProps> = ({
     >
       {/* LEFT SIDE */}
       <div className="flex items-center gap-3">
-        <FaBookmark size={15} className="text-blue-400 flex-shrink-0" />
+        <BiBookmark size={20} className="text-blue-400 flex-shrink-0" />
         <div>
           <h2 className="font-semibold text-[13px] text-white hover:text-blue-500">
             {title}
