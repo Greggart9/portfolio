@@ -17,8 +17,8 @@ import bookmarkData from "./data/bookmarkData";
 
 export default function HomePage() {
 
-  const recentProjects = portfolioData.slice(0, 6);
-  const recentBookmarks = bookmarkData.slice(0, 5);
+  const recentProjects = portfolioData.slice(-6);
+  const recentBookmarks = bookmarkData.slice(-5);
 
 
   type Project = typeof portfolioData[number];

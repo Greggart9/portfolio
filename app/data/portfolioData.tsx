@@ -41,7 +41,7 @@ const portfolioData = [
       description:
         "A conceptual campaign merging AI and visual design for storytelling innovation.",
     },
-        {
+    {
       id: 5,
       title: "Cybernetic Dreams",
       category: "Content Strategy",
@@ -51,33 +51,73 @@ const portfolioData = [
       description:
         "A conceptual campaign merging AI and visual design for storytelling innovation.",
     },
-            {
+      {
       id: 6,
       title: "Cybernetic Dreams",
       category: "Content Strategy",
       client: "Greggart9",
       date: "Jan 10, 2024",
-      image: "/image/img3.jpeg",
+      image: "/image/img16.jpeg",
       description:
         "A conceptual campaign merging AI and visual design for storytelling innovation.",
     },
-            {
+    {
       id: 7,
       title: "Cybernetic Dreams",
       category: "Content Strategy",
       client: "Greggart9",
       date: "Jan 10, 2024",
-      image: "/image/img3.jpeg",
+      image: "/image/img9.jpeg",
       description:
         "A conceptual campaign merging AI and visual design for storytelling innovation.",
     },
-            {
+      {
       id: 8,
       title: "Cybernetic Dreams",
       category: "Content Strategy",
       client: "Greggart9",
       date: "Jan 10, 2024",
-      image: "/image/img3.jpeg",
+      image: "/image/img7.jpeg",
+      description:
+        "A conceptual campaign merging AI and visual design for storytelling innovation.",
+    },
+      { 
+      id: 9,
+      title: "Cybernetic Dreams",
+      category: "Content Strateg",
+      client: "Greggart9",
+      date: "Jan 10, 2024",
+      image: "/image/img5.jpeg",
+      description:
+        "A conceptual campaign merging AI and visual design for storytelling innovation.",
+    },
+      {
+      id: 10,
+      title: "Cybernetic Dreams",
+      category: "Content Strategy",
+      client: "Greggart9",
+      date: "Jan 10, 2024",
+      image: "/image/img6.jpeg",
+      description:
+        "A conceptual campaign merging AI and visual design for storytelling innovation.",
+    },
+    {
+      id: 11,
+      title: "Cybernetic Dreams",
+      category: "Content Strategy",
+      client: "Greggart9",
+      date: "Jan 10, 2024",
+      image: "/image/img8.jpeg",
+      description:
+        "A conceptual campaign merging AI and visual design for storytelling innovation.",
+    },
+      {
+      id: 12,
+      title: "Cybernetic Dreams",
+      category: "Content Strategy",
+      client: "Greggart9",
+      date: "Jan 10, 2024",
+      image: "/image/img10.jpeg",
       description:
         "A conceptual campaign merging AI and visual design for storytelling innovation.",
     },

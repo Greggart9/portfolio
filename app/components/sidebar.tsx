@@ -1,6 +1,11 @@
 import React from 'react'
 import { RiHomeLine } from "react-icons/ri";
 import { PiBookmarkBold } from "react-icons/pi";
+import { FaRegCircleUser } from "react-icons/fa6";
+import { LiaPhoneSquareSolid } from "react-icons/lia";
+import { IoMdPhotos } from "react-icons/io";
+import { HiOutlineSquares2X2 } from "react-icons/hi2";
+import { PiMouseSimple } from "react-icons/pi";
 import RotatingTitle from './rotatingTitle';
 
 const sidebar = () => {
@@ -30,12 +35,21 @@ const sidebar = () => {
         </a>
 
         <a href="/portfolio" className="hover:text-white flex items-center text-center p-2 rounded">
-        <PiBookmarkBold size={20} className="inline  flex-shrink-0 mr-2" />
-        <p>Portfolio</p>
+          <HiOutlineSquares2X2 size={20} className="inline  flex-shrink-0 mr-2" />
+          <p>Portfolio</p>
         </a>
-        
-        <a href="/portfolio-alt" className="hover:text-white p-2 rounded">Portfolio Alt</a>
-        <a href="/photo" className="hover:text-white p-2 rounded">Photos</a>
+         
+        {/* Portfolio Alt */}
+        <a href="/portfolio-alt" className="hover:text-white flex items-center text-center p-2 rounded">
+          <PiMouseSimple size={20} className="inline  flex-shrink-0 mr-2" />
+          <p>Portfolio Alt</p>
+        </a>
+
+        {/* Gallery */}
+        <a href="/gallery" className="hover:text-white flex items-center text-center p-2 rounded">
+          <IoMdPhotos size={20} className="inline  flex-shrink-0 mr-2" />
+          <p>Gallery</p>
+        </a>
 
         {/* Bookmark */}
         <a href="/bookmarks" className="hover:text-white flex items-center text-center p-2 rounded">
@@ -43,8 +57,17 @@ const sidebar = () => {
         <p>Bookmarks</p>
         </a>
 
-        <a href="/about" className="hover:text-white p-2 rounded">About</a>
-        <a href="/contact" className="hover:text-white p-2 rounded">Contact</a>
+        {/* About */}
+        <a href="/about" className="hover:text-white flex items-center text-center p-2 rounded">
+          <FaRegCircleUser size={20} className="inline  flex-shrink-0 mr-2" />
+          <p>About</p>
+        </a>
+        
+        {/* Contact */}
+        <a href="/contact" className="hover:text-white flex items-center text-center p-2 rounded">
+          <LiaPhoneSquareSolid size={20} className="inline  flex-shrink-0 mr-2" />
+          <p>Contact</p>
+        </a>
       </nav>
 
 
