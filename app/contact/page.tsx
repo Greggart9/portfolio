@@ -4,7 +4,7 @@ import Social from '../components/social';
 
 const page = () => {
   return (
-    <div className='h-screen grid md:grid-cols-[40%_60%]'>
+    <div className='h-screen flex flex-col md:grid md:grid-cols-[60%_40%] lg:grid-cols-[40%_60%]'>
 
       {/* LEFT COLUMN */}
       <div className="bg-[#0a0f1c] max-w-lg w-full space-y-6 p-12">
