@@ -32,7 +32,7 @@ const page = () => {
         </div>
 
         {/* Social icons */}
-        <div className="mt-15 flex">
+        <div className="mt-10 mb-1 ml-1 flex">
            <Social />
         </div>
       </div>

@@ -7,6 +7,7 @@ import { IoMdPhotos } from "react-icons/io";
 import { HiOutlineSquares2X2 } from "react-icons/hi2";
 import { PiMouseSimple } from "react-icons/pi";
 import RotatingTitle from './rotatingTitle';
+import { MdOutlinePhoneInTalk } from "react-icons/md";
 
 const sidebar = () => {
    return (
@@ -64,7 +65,7 @@ const sidebar = () => {
         
         {/* Contact */}
         <a href="/contact" className="hover:text-white flex items-center text-center p-2 rounded">
-          <LiaPhoneSquareSolid size={20} className="inline  flex-shrink-0 mr-2" />
+          <MdOutlinePhoneInTalk size={20} className="inline  flex-shrink-0 mr-2" />
           <p>Contact</p>
         </a>
       </nav>

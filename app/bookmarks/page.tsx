@@ -14,7 +14,7 @@ const Bookmarks = () => {
 
       <div className="">
         {bookmarkData.map((item) => (
-          <BookmarkCard key={item.id} {...item} />
+          <BookmarkCard  key={item.id} {...item} />
         ))}
       </div>
     </div>
