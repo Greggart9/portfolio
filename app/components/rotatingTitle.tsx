@@ -1,7 +1,8 @@
 "use client";
+import { div } from "framer-motion/client";
 import React, { useState, useEffect } from "react";
 
-const titles = ["Web Developer", "Artist",];
+const titles = ["Web Developer", "Artist", "Graphics Designer", "Freelancer", "Illustrator", "Virtual Assistant"];
 
 const RotatingTitle = () => {
   const [currentTitle, setCurrentTitle] = useState(titles[0]);
@@ -19,9 +20,15 @@ const RotatingTitle = () => {
   }, []);
 
   return (
-    <p className="text-m font-normal transition-opacity duration-500 animate-slide-up">
-      {currentTitle}
-    </p>
+    <div>
+
+        <h2 className="text-l font-bold">Greggart9</h2>
+        <p className="text-m font-normal transition-opacity duration-500 animate-slide-up">
+          {currentTitle}
+        </p>
+    </div>
+    
+
   );
 };
 

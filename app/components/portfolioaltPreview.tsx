@@ -20,9 +20,9 @@ const PortfolioaltPreview: React.FC<Props> = ({ projects, activeId, setActiveId 
           <img
             src={p.image}
             alt={p.title}
-            className="w-3/4 h-[70vh] object-cover rounded-2xl shadow-lg"
+            className="w-full h-[90%] object-cover shadow-lg"
           />
-          <h2 className="text-md font-bold absolute left-35 bottom-35 bg-gray-900/80 p-2 rounded-xl text-white">{p.title}</h2>
+          <h2 className="text-md font-bold absolute left-15 bottom-25 bg-gray-900/80 p-2 rounded-xl text-white">{p.title}</h2>
 
         </div>
       ))}

@@ -1,13 +1,9 @@
 "use client";
 
-import Sidebar from "./components/sidebar";
 import Image from "next/image";
-import { FaApple } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
-import { FaSpotify } from "react-icons/fa";
 import portfolioData from "./data/portfolioData";
 import PortfolioCard from "./components/portfolioCard";
-import { use } from "react";
+import Social from "./components/social";
 import React, { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import PortfolioDetail from "./components/portfolioDetail";
@@ -29,10 +25,10 @@ export default function HomePage() {
               {/* LEFT COLUMN */}
               <div className="overflow-y-auto flex flex-col mt-10 items-center border-r-1 pr-4 border-gray-700">
                 <Image
-                  src="/image/pfp.png"
+                  src="/image/profile.jpg"
                   alt="Profile picture"
                   width={250}
-                  height={800}
+                  height={600}
                   className="rounded-2xl object-cover"
                 />
         
@@ -46,35 +42,14 @@ export default function HomePage() {
                 </div>
         
                 {/* Social icons */}
-                <div className=" flex mt-25 gap-4 justify-center md:justify-start">
-                  <a
-                    href="https://apple.com"
-                    target="_blank"
-                    className="text-red-600 hover:text-white bg-blue-100 py-2 px-6 rounded"
-                  >
-                    <FaApple size={20} />   
-                  </a>
-                  <a
-                    href="https://spotify.com"
-                    target="_blank"
-                    className="text-green-400 hover:text-white  bg-blue-100 py-2 px-6 rounded"
-                  >
-                    <FaSpotify size={20} />
-                  </a>
-                  <a
-                    href="https://x.com"
-                    target="_blank"
-                    className="text-black hover:text-white  bg-blue-100 py-2 px-6 rounded"
-                  >
-                    <FaXTwitter size={20} />
-                  </a>
+                <div className="mt-20 flex justify-center">
+                  <Social />
                 </div>
               </div>
         
 
               {/* RIGHT COLUMN */}
               <div className=" py-8 overflow-y-auto">
-
 
                    {/* Portfolio Grid */}
               <div className="px-10">
@@ -107,9 +82,6 @@ export default function HomePage() {
                   ))}
                 </section>
               </div>
-
-
-
                 </div>
             </div>
     </>

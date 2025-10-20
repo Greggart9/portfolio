@@ -1,8 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { FaApple } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
-import { FaSpotify } from "react-icons/fa";
+import Social from "../components/social";
 
 const page = () => {
   return (
@@ -34,28 +32,8 @@ const page = () => {
         </div>
 
         {/* Social icons */}
-        <div className=" flex mt-6 gap-7 justify-center md:justify-start">
-          <a
-            href="https://apple.com"
-            target="_blank"
-            className="text-red-600 hover:text-white bg-blue-100 py-2 px-8 rounded"
-          >
-            <FaApple size={20} />   
-          </a>
-          <a
-            href="https://spotify.com"
-            target="_blank"
-            className="text-green-400 hover:text-white  bg-blue-100 py-2 px-8 rounded"
-          >
-            <FaSpotify size={20} />
-          </a>
-          <a
-            href="https://x.com/Oluwad_amilare"
-            target="_blank"
-            className="text-black hover:text-white  bg-blue-100 py-2 px-8 rounded"
-          >
-            <FaXTwitter size={20} />
-          </a>
+        <div className="mt-15 flex">
+           <Social />
         </div>
       </div>
 

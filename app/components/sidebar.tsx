@@ -22,7 +22,6 @@ const sidebar = () => {
           className="rounded-full object-cover"
         />
         <span>
-          <h2 className="text-center text-l font-bold">Greggart9</h2>
           <RotatingTitle />
         </span>
       </div>
@@ -82,8 +81,8 @@ const sidebar = () => {
           className="rounded-full object-cover"
         />
         <span>
-          <p className="text-xm font-bold">path 2025</p>
-          <p>by <span className='font-bold text-xm'>Greggart9</span></p>
+          <p className="text-[12px] ">path @ 2025</p>
+          <p className='text-[12px]'>by <span className='font-bold'>Greggart9</span></p>
         </span>
       </div>
     </aside>
