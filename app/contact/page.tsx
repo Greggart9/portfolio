@@ -4,10 +4,10 @@ import Social from '../components/social';
 
 const page = () => {
   return (
-    <div className='h-screen flex flex-col md:grid md:grid-cols-[60%_40%] lg:grid-cols-[40%_60%]'>
+    <div className='h-screen w-full flex flex-col lg:grid lg:grid-cols-[50%_50%]'>
 
       {/* LEFT COLUMN */}
-      <div className="bg-[#0a0f1c] max-w-lg w-full space-y-6 p-12">
+      <div className="bg-[#0a0f1c] h-screen w-full space-y-6 p-12">
 
         <div>
           {/* Header */}
@@ -74,9 +74,9 @@ const page = () => {
         </div>
 
       {/* RIGHT COLUMN */}
-        <div className="w-full h-full">
+        <div className="w-full h-screen">
             <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.268766261915!2d6.738613174750322!3d6.193667093793971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1043f34457440435%3A0xb0feee430246e065!2sasaba%20Delta%20state!5e1!3m2!1sen!2sng!4v1759702213612!5m2!1sen!2sng"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126927.19605233026!2d6.632023278750763!3d6.200911113466579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104392b2b061bd39%3A0x749611dbcabe9489!2sAsaba%2C%20Delta!5e0!3m2!1sen!2sng!4v1761047717428!5m2!1sen!2sng"
             width="100%"
             height="100%"
             style={{ border: 0 }}

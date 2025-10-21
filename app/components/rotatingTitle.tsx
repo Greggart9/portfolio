@@ -22,7 +22,7 @@ const RotatingTitle = () => {
   return (
     <div>
 
-        <h2 className="text-l font-bold">Greggart9</h2>
+        <h2 className="text-l text-white font-bold">Greggart9</h2>
         <p className="text-sm font-normal text-gray-400 transition-opacity duration-500 animate-fadeIn">
           {currentTitle}
         </p>

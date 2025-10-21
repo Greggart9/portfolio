@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Sidebar from "./components/sidebar";
+import MobileMenu from "./components/mobileMenu";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,13 +27,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex`}>
+         
+        <div className="md:hidden fixed top-0 right-0 w-full z-50">
+          <MobileMenu />
+        </div>
+        
+
         {/* Sidebar stays fixed */}
-        <div className="fixed top-0 left-0 h-screen">
+        <div className="fixed top-0 left-0 h-screen hidden md:block">
           <Sidebar />
         </div>
 
         {/* Main content is pushed to the right */}
-        <main className="flex-1 ml-84 bg-gray-100 min-h-screen">
+        <main className="flex-1 mt-18 md:mt-0 md:ml-84 bg-gray-100 min-h-screen">
           {children}
         </main>
       </body>
