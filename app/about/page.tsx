@@ -4,21 +4,21 @@ import Social from "../components/social";
 
 const page = () => {
   return (
-    <div className="h-screen grid md:grid-cols-[40%_60%] bg-[#0a0f1c] overflow-hidden p-10">
+    <div className="w-full flex flex-col xl:grid xl:grid-cols-[40%_60%] bg-[#0a0f1c] overflow-hidden p-5">
       {/* LEFT COLUMN */}
-      <div className="overflow-y-auto">
+      <div className="h-screen w-full px-5 py-8 overflow-y-auto">
         <Image
           src="/image/pfp.png"
           alt="Profile picture"
-          width={400}
+          width={800}
           height={800}
           className="rounded-2xl object-cover"
         />
 
-        <div className="mt-6 text-center md:text-left">
+        <div className="mt-6 text-left">
           <p className="text-gray-400 text-sm">Who I am?</p>
           <h1 className="text-2xl font-bold text-white">Greggart9</h1>
-          <p className="text-gray-300 max-w-sm leading-8 mt-4">
+          <p className="text-gray-300 xl:max-w-sm leading-8 mt-4">
             Originally from Nigeria, Greggart9 is not just a web developer but
             also a designer and creative thinker. With a background in building
             websites for ministries, businesses, and individuals, he blends
@@ -32,13 +32,13 @@ const page = () => {
         </div>
 
         {/* Social icons */}
-        <div className="mt-10 mb-1 ml-1 flex">
+        <div className="mt-10 mb-1 items-center ml-1 flex">
            <Social />
         </div>
       </div>
 
       {/* RIGHT COLUMN */}
-      <div className="px-10 py-8 overflow-y-auto">
+      <div className="px-10 py-10 h-screen w-full border-t-1 xl:mt-0 border-t-white xl:border-none overflow-y-auto">
         <h2 className="text-xl text-white font-bold leading-relaxed">
           Full-Stack Creative | Web Developer, Graphic Designer & Virtual
           Assistant
