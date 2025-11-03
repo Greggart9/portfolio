@@ -63,7 +63,7 @@ const bookmarkData = [
     title: "Vercel Edge Functions — The Power of Speed",
     description:
       "Learn how to deploy ultra-fast serverless functions globally using Vercel Edge for your Next.js projects.",
-    category: "Web DevOps",
+    category: "WebDev",
     href: "https://vercel.com/docs/functions/edge-functions",
   },
   {

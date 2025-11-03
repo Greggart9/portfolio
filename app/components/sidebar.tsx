@@ -11,7 +11,7 @@ import { MdOutlinePhoneInTalk } from "react-icons/md";
 
 const sidebar = () => {
    return (
-     <aside className="h-screen w-84 star-bg text-white flex flex-col pl-16 pt-16 p-4">
+     <aside className="h-screen w-74 star-bg text-white flex flex-col pl-12 pt-16 p-4">
 
       {/* PROFILE */}
       <div className='flex items-center gap-4 mb-8'>

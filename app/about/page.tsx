@@ -6,7 +6,7 @@ const page = () => {
   return (
     <div className="w-full flex flex-col xl:grid xl:grid-cols-[40%_60%] bg-[#0a0f1c] overflow-hidden p-5">
       {/* LEFT COLUMN */}
-      <div className="h-screen w-full px-5 py-8 overflow-y-auto">
+      <div className="w-full h-auto xl:h-screen px-5 py-8 overflow-visible xl:overflow-y-auto">
         <Image
           src="/image/pfp.png"
           alt="Profile picture"
@@ -38,7 +38,7 @@ const page = () => {
       </div>
 
       {/* RIGHT COLUMN */}
-      <div className="px-10 py-10 h-screen w-full border-t-1 xl:mt-0 border-t-white xl:border-none overflow-y-auto">
+      <div className="w-full px-10 py-10 border-t border-gray-700 xl:border-none overflow-visible xl:overflow-y-auto h-auto xl:h-screen xl:mt-0">
         <h2 className="text-xl text-white font-bold leading-relaxed">
           Full-Stack Creative | Web Developer, Graphic Designer & Virtual
           Assistant
