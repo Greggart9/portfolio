@@ -22,7 +22,7 @@ export default function HomePage() {
   const [activeProject, setActiveProject] = useState<Project | null>(null);
   return (
     <>
-        <div className="w-full flex flex-col xl:grid xl:grid-cols-[27%_73%] bg-[#0a0f1c] xl:h-screen h-auto overflow-y-auto py-10 p-3 sm:p-6">
+        <div className="w-full flex flex-col xl:grid xl:grid-cols-[27%_73%] bg-[#0a0f1c] xl:h-screen h-auto overflow-y-auto py-10 p-6">
 
               {/* LEFT COLUMN */}
               <div className="w-full flex flex-col items-center xl:h-screen h-auto xl:overflow-y-auto xl:border-r-1 pr-4 border-gray-700">
@@ -82,7 +82,7 @@ export default function HomePage() {
                {/* Recent Blogs */}
               <div className="border-t border-gray-700 mt-16 pt-14">
                 <section className="">
-                <h2 className="text-xl px-4 sm:px-12 font-bold text-white mb-1">Recent Bookmarks</h2>
+                <h2 className="text-xl sm:px-12 font-bold text-white mb-1">Recent Bookmarks</h2>
                 <p className="text-white px-4 sm:px-12 text-sm mb-6 font-normal">I enjoy browsing miscellaneous content on the internet that I believe would also appeal to my followers.</p>
                   {recentBookmarks.map((item, i) => (
                     <BookmarkCard key={i} {...item} />
