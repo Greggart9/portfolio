@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Sidebar from "./components/sidebar";
 import MobileMenu from "./components/mobileMenu";
+import { Analytics } from "@vercel/analytics/next"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -41,6 +42,7 @@ export default function RootLayout({
         {/* Main content is pushed to the right */}
         <main className="flex-1 mt-18 md:mt-0 md:ml-74 bg-gray-100 min-h-screen">
           {children}
+          <Analytics />
         </main>
       </body>
     </html>
