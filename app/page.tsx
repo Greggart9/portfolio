@@ -22,7 +22,7 @@ export default function HomePage() {
   const [activeProject, setActiveProject] = useState<Project | null>(null);
   return (
     <>
-        <div className="w-full flex flex-col xl:grid xl:grid-cols-[27%_73%] bg-[#0a0f1c] xl:h-screen h-auto overflow-y-auto py-10 p-6">
+        <div className="w-full flex flex-col xl:grid xl:grid-cols-[27%_73%] bg-[#0a0f1c] xl:h-screen h-auto overflow-y-auto py-10 p-3 sm:p-6">
 
               {/* LEFT COLUMN */}
               <div className="w-full flex flex-col items-center xl:h-screen h-auto xl:overflow-y-auto xl:border-r-1 pr-4 border-gray-700">
@@ -31,10 +31,10 @@ export default function HomePage() {
                   alt="Profile picture"
                   width={600}
                   height={500}
-                  className="rounded-2xl hidden sm:block object-cover"
+                  className="rounded-2xl object-cover"
                 />
         
-                <div className="mt-6 px-8 xl:px-1 text-left">
+              <div className="mt-6 sm:px-8 xl:px-1 text-left">
                   <p className="text-gray-400 text-xs">Howdy! I'm Greggart9</p>
                   <TypingIntro />
                   <p className="text-gray-300 xl:max-w-sm leading-8 mt-4">
@@ -59,7 +59,7 @@ export default function HomePage() {
               <div className="py-8 xl:overflow-y-auto overflow-visible xl:h-screen h-auto">
 
                    {/* Portfolio Grid */}
-              <div className="px-10 border-t border-gray-700 pt-14 xl:border-none">
+              <div className="sm:px-10 border-t border-gray-700 pt-14 xl:border-none">
 
                 <h2 className="text-xl font-bold text-white mb-1">Recent Projects</h2>
                 <p className="text-white mb-6 text-sm font-normal">Take a look at the stuff I've been working on recently. I'm editable from the template options</p>
@@ -82,8 +82,8 @@ export default function HomePage() {
                {/* Recent Blogs */}
               <div className="border-t border-gray-700 mt-16 pt-14">
                 <section className="">
-                <h2 className="text-xl px-12 font-bold text-white mb-1">Recent Bookmarks</h2>
-                <p className="text-white px-12 text-sm mb-6 font-normal">I enjoy browsing miscellaneous content on the internet that I believe would also appeal to my followers.</p>
+                <h2 className="text-xl px-4 sm:px-12 font-bold text-white mb-1">Recent Bookmarks</h2>
+                <p className="text-white px-4 sm:px-12 text-sm mb-6 font-normal">I enjoy browsing miscellaneous content on the internet that I believe would also appeal to my followers.</p>
                   {recentBookmarks.map((item, i) => (
                     <BookmarkCard key={i} {...item} />
                   ))}

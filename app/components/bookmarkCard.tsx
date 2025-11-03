@@ -21,7 +21,7 @@ const BookmarkCard: React.FC<BookmarkCardProps> = ({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center justify-between w-full hover:bg-[#07127726] transition-colors p-4 px-12 text-gray-400 hover:text-white"
+      className="flex items-center justify-between w-full hover:bg-[#07127726] transition-colors p-4 px-4 sm:px-12 text-gray-400 hover:text-white"
     >
       {/* LEFT SIDE */}
       <div className="flex items-center gap-3">
