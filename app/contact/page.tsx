@@ -74,7 +74,7 @@ const page = () => {
         </div>
 
       {/* RIGHT COLUMN */}
-        <div className="w-full h-screen">
+        <div className="w-full min-h-screen">
             <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126927.19605233026!2d6.632023278750763!3d6.200911113466579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104392b2b061bd39%3A0x749611dbcabe9489!2sAsaba%2C%20Delta!5e0!3m2!1sen!2sng!4v1761047717428!5m2!1sen!2sng"
             width="100%"

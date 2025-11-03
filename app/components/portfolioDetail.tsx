@@ -28,7 +28,7 @@ const PortfolioDetail: React.FC<PortfolioDetailProps> = ({ project, onClose }) =
       transition={{ duration: 0.15, ease: "easeInOut" }}
     >
       <motion.div
-        className="bg-[#0f1629] rounded-2xl max-w-2xl w-full p-10 text-white relative shadow-2xl"
+        className="bg-[#0f1629] rounded-2xl max-w-2xl w-full p-5 sm:p-10 text-white relative shadow-2xl"
         initial={{ opacity: 0, y: 30, scale: 0.98 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: 20, scale: 0.98 }}

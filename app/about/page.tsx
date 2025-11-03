@@ -38,7 +38,7 @@ const page = () => {
       </div>
 
       {/* RIGHT COLUMN */}
-      <div className="w-full px-10 py-10 border-t border-gray-700 xl:border-none overflow-visible xl:overflow-y-auto h-auto xl:h-screen xl:mt-0">
+      <div className="w-full px-5 sm:px-10 py-10 border-t border-gray-700 xl:border-none overflow-visible xl:overflow-y-auto h-auto xl:h-screen xl:mt-0">
         <h2 className="text-xl text-white font-bold leading-relaxed">
           Full-Stack Creative | Web Developer, Graphic Designer & Virtual
           Assistant
