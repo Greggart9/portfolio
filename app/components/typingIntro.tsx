@@ -7,13 +7,17 @@ const TypingIntro = () => {
       I am a{" "}
       <TypeAnimation
         sequence={[
+          "Freelancer", 2000,
+          "", 500,
           "Graphic Designer", 2000,
           "", 500, // this causes a backspace effect
-          "Thinker", 2000,
+          "WordPress Designer", 2000,
           "", 500,
-          "Artist", 2000,
+          "Illustrator", 2000,
           "", 500,
-          "Logo Designer", 2000,
+          "Frontend Developer", 2000,
+          "", 500,
+          "Virtual Assistant", 2000,
           "", 500,
         ]}
         wrapper="span"

@@ -38,13 +38,11 @@ export default function HomePage() {
                   <p className="text-gray-400 text-xs">Howdy! I'm Greggart9</p>
                   <TypingIntro />
                   <p className="text-gray-300 xl:max-w-sm leading-8 mt-4">
-                    I’m a Frontend Developer, Artist, and Graphics Designer with a passion
-                     for transforming ideas into visually striking and functional experiences. 
-                     As a Freelancer, I collaborate with clients to bring their visions to life
-                      through creative design, thoughtful code, and artistic expression. 
-                      Whether I’m illustrating a concept, designing a brand, or building 
-                      a responsive website, my goal is always to craft work that inspires,
-                       engages, and leaves a lasting impression.
+                    I turn ideas into engaging visual and digital experiences — blending creativity,
+                     design, and functionality to deliver work that connects, inspires, and stands out.
+                      From illustrations and branding to responsive web experiences, I focus on bringing
+                       imagination to life with purpose and precision.
+
                   </p>
                 </div>
         

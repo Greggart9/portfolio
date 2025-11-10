@@ -34,13 +34,16 @@ export default function RootLayout({
         </div>
         
 
+
+
+        {/* Main content is pushed to the right */}
+        <main className="flex-1 mt-18 md:mt-0 md:ml-74 bg-gray-100 min-h-screen">
+
         {/* Sidebar stays fixed */}
         <div className="fixed top-0 left-0 h-screen hidden md:block">
           <Sidebar />
         </div>
-
-        {/* Main content is pushed to the right */}
-        <main className="flex-1 mt-18 md:mt-0 md:ml-74 bg-gray-100 min-h-screen">
+        
           {children}
           <Analytics />
         </main>

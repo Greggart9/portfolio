@@ -19,15 +19,14 @@ const page = () => {
           <p className="text-gray-400 text-sm">Who I am?</p>
           <h1 className="text-2xl font-bold text-white">Greggart9</h1>
           <p className="text-gray-300 xl:max-w-sm leading-8 mt-4">
-            Originally from Nigeria, Greggart9 is not just a web developer but
-            also a designer and creative thinker. With a background in building
-            websites for ministries, businesses, and individuals, he blends
-            functionality with modern design. After exploring different tools
-            and platforms, he found his niche in WordPress and frontend
+            Greggart9  is originally from Nigeria, I am not just a Web developer but
+            also a Designer and Creative thinker. With a background in building
+            websites,I blends functionality with modern design. After exploring different tools
+            and platforms, I found my niche in WordPress and frontend
             technologies, crafting responsive websites that tell a story. Away
-            from the screen, he enjoys exploring new tech trends, dabbling in
+            from the screen, I enjoy exploring new tech trends, dabbling in
             graphic design, and finding inspiration in everyday life — always
-            chasing fresh ideas to bring into his work.
+            chasing fresh ideas to bring into my work.
           </p>
         </div>
 
@@ -40,14 +39,14 @@ const page = () => {
       {/* RIGHT COLUMN */}
       <div className="w-full px-5 sm:px-10 py-10 border-t border-gray-700 xl:border-none overflow-visible xl:overflow-y-auto h-auto xl:h-screen xl:mt-0">
         <h2 className="text-xl text-white font-bold leading-relaxed">
-          Full-Stack Creative | Web Developer, Graphic Designer & Virtual
+          Full-Stack Creative | Web Developer, Illustrator & Virtual
           Assistant
         </h2>
         <p className="mt-4 text-gray-300 text-lg leading-relaxed">
           I’m a versatile freelancer with a unique blend of technical and
           creative skills. On one hand, I design and develop modern, responsive
-          websites using HTML, CSS, JavaScript, React, and Node.js. On the
-          other, I create eye-catching graphics, vector art, and NFT designs
+          websites using React,Tailwind CSS and Next.js. On the
+          other, I create eye-catching graphics, illustrations, and NFT designs
           that give brands a strong visual identity.
           <br />
           <br />

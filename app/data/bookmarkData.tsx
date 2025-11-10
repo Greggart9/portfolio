@@ -16,7 +16,7 @@ const bookmarkData = [
     description:
       "A curated guide of practical tips for designing sleek.",
     category: "Design",
-    href: "https://tailwindcss.com/blog/utility-first",
+    href: "https://tailwindcss.com",
   },
   {
     id: 3,
@@ -52,11 +52,11 @@ const bookmarkData = [
   },
   {
     id: 7,
-    title: "Figma Auto Layout Mastery",
+    title: "Figma",
     description:
       "A deep dive into Figma’s Auto Layout features for building scalable.",
     category: "Design",
-    href: "https://help.figma.com/hc/en-us/articles/5731482312599-Auto-layout",
+    href: "https://help.figma.com/hc/en-us/categories/360002051613-Get-started",
   },
   {
     id: 8,
@@ -80,7 +80,7 @@ const bookmarkData = [
     description:
       "Step-by-step practices for improving accessibility in React apps.",
     category: "Accessibility",
-    href: "https://react.dev/learn/accessibility",
+    href: "https://react.dev",
   },
 ];
 
