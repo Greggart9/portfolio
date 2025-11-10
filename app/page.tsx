@@ -60,7 +60,7 @@ export default function HomePage() {
               <div className="sm:px-10 border-t border-gray-700 pt-14 xl:border-none">
 
                 <h2 className="text-xl font-bold text-white mb-1">Recent Projects</h2>
-                <p className="text-white mb-6 text-sm font-normal">Take a look at the stuff I've been working on recently. I'm editable from the template options</p>
+                <p className="text-white mb-6 text-sm font-normal">Take a look at the stuff I've been working on recently.</p>
                     <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
                       {recentProjects.map((project) => (
                         <PortfolioCard key={project.id} {...project} onClick={() => setActiveProject(project)} />
