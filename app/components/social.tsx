@@ -2,6 +2,8 @@ import React from 'react'
 import { IoLogoInstagram } from "react-icons/io";
 import { FaSpotify } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
+import { FaUpwork } from "react-icons/fa6";
+import { AiOutlineLinkedin } from "react-icons/ai";
 
 const Social = () => {
   return (
@@ -9,18 +11,18 @@ const Social = () => {
         {/* Social icons */}
                 <div className=" flex justify-center md:justify-start">
                   <a
-                    href="https://www.instagram.com/damilar.e/"
+                    href="https://www.upwork.com/freelancers/~01f4206c2db39023fa"
                     target="_blank"
                     className=" hover:text-white  py-2 px-8 rounded"
                   >
-                    <IoLogoInstagram className='text-blue-700' size={20} />   
+                    <FaUpwork className='text-blue-700' size={20} />   
                   </a>
                   <a
-                    href="https://open.spotify.com/user/wij1xqrzvcaf03gdnjllt55ec?si=0a9af98b5667433b"
+                    href="https://linkedin.com/in/oluwadamilare-ogundare-89aa75246"
                     target="_blank"
                     className=" hover:text-white  py-2 px-8 rounded"
                   >
-                    <FaSpotify className='text-blue-700' size={20} />
+                    <AiOutlineLinkedin className='text-blue-700' size={20} />
                   </a>
                   <a
                     href="https://x.com/Oluwad_amilare"
