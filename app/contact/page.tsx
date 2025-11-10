@@ -1,8 +1,35 @@
+"use client";
+
+
 import React from 'react'
 import Image from 'next/image'
 import Social from '../components/social';
+import { useState } from 'react';
 
 const page = () => {
+
+  const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [loading, setLoading] = useState(false);
+  const [sent, setSent] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setLoading(true);
+
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      body: JSON.stringify(form),
+    });
+
+    setLoading(false);
+
+    if (res.ok) {
+      setSent(true);
+      setForm({ name: "", email: "", message: "" });
+    }
+  };
+
+
   return (
     <div className='h-screen w-full flex flex-col lg:grid lg:grid-cols-[50%_50%]'>
 
@@ -14,18 +41,21 @@ const page = () => {
           <div>
             <h2 className="text-2xl font-extrabold text-white">Contact</h2>
             <p className="mt-2 text-gray-400 text-sm font-medium">
-              Our team will be on-hand to return calls during business hours Monday to Friday.
+              I’ll be available to respond during business hours, Monday to Saturday.
             </p>
           </div>
 
           {/* Form */}
-          <form className="space-y-5 pt-12">
+          <form className="space-y-5 pt-12" onSubmit={handleSubmit}>
             {/* Name */}
             <div>
               <label className="block text-sm mb-2 text-white">Name</label>
               <input
                 type="text"
-                placeholder="Greggart9"
+                required
+                placeholder="Name"
+                value={form.name}
+                onChange={(e) => setForm({ ...form, name: e.target.value })}
                 className="w-full rounded-lg bg-[#101426] border border-transparent
                 focus:border-blue-500 focus:ring-2 focus:ring-blue-500 px-4 py-3
                   text-white placeholder-gray-400 outline-none transition"
@@ -37,6 +67,9 @@ const page = () => {
               <label className="block text-sm mb-2 text-white">Email</label>
               <input
                 type="email"
+                required
+                value={form.email}
+                onChange={(e) => setForm({ ...form, email: e.target.value })}
                 placeholder="greggart9@gmail.com"
                 className="w-full rounded-lg bg-[#101426] border border-transparent
                 focus:border-blue-500 focus:ring-2 focus:ring-blue-500 px-4 py-3
@@ -50,6 +83,9 @@ const page = () => {
               <textarea
                 rows={4}
                 placeholder="Your message..."
+                value={form.message}
+                onChange={(e) => setForm({ ...form, message: e.target.value })}
+                required
                 className="w-full rounded-lg bg-[#101426] border border-transparent
                 focus:border-blue-500 focus:ring-2 focus:ring-blue-500 px-4 py-3
                   text-white placeholder-gray-400 outline-none transition"
@@ -59,12 +95,15 @@ const page = () => {
             {/* Button */}
             <button
               type="submit"
+              disabled={loading}
               className="w-full bg-blue-600 hover:bg-blue-700 transition-colors
               px-4 py-3 rounded-lg font-semibold text-white"
             >
-              Submit
+              {loading ? "Sending..." : "Send Message"}
             </button>
           </form>
+
+          {sent && <p className="text-green-400 mt-4">Message sent successfully ✅</p>}
         </div>
 
         <div className='mt-15 flex justify-center'>
