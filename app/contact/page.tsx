@@ -70,7 +70,7 @@ const page = () => {
                 required
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
-                placeholder="greggart9@gmail.com"
+                placeholder="yourmail@gmail.com"
                 className="w-full rounded-lg bg-[#101426] border border-transparent
                 focus:border-blue-500 focus:ring-2 focus:ring-blue-500 px-4 py-3
                   text-white placeholder-gray-400 outline-none transition"
