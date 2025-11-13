@@ -75,7 +75,7 @@ const sidebar = () => {
       {/* BOTTOM */}
       <div className='flex mt-32  items-center gap-4 mb-8'>
         <img
-          src="/image/img.png"
+          src="/image/img40.png"
           alt="My Profile"
           width={50}
           height={50}
