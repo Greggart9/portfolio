@@ -38,6 +38,7 @@ const PortfolioPage = () => {
           <PortfolioDetail
             project={activeProject}
             onClose={() => setActiveProject(null)}
+            onOpen={() => {}}
           />
         )}
       </AnimatePresence>
