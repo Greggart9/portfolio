@@ -18,11 +18,22 @@ const PortfolioCard: React.FC<PortfolioCardProps> = ({ title, category, image, o
         onClick={onClick}
         className="relative bg-[#0f1629] rounded-md overflow-hidden group cursor-pointer"
         >
-        <img
-            src={image}
-            alt={title}
-            className="w-full h-56 object-cover "
+        {image.endsWith(".mp4") ? (
+        <video
+          src={image}
+          className="w-full h-56 object-cover"
+          autoPlay
+          loop
+          muted
+          playsInline
         />
+      ) : (
+        <img
+          src={image}
+          alt={title}
+          className="w-full h-56 object-cover"
+        />
+      )}
 
         <ArrowUpRight
             size={20}

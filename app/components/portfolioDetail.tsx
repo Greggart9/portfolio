@@ -11,14 +11,16 @@ type Project = {
   date: string;
   image: string;
   description: string;
+  link?: string;
 };
 
 interface PortfolioDetailProps {
   project: Project;
   onClose: () => void;
+  onOpen: () => void;
 }
 
-const PortfolioDetail: React.FC<PortfolioDetailProps> = ({ project, onClose }) => {
+const PortfolioDetail: React.FC<PortfolioDetailProps> = ({ project, onClose, onOpen }) => {
   return (
     <motion.div
       className="fixed inset-0 z-50 flex justify-center items-start bg-black/60 backdrop-blur-sm overflow-y-auto p-10"
@@ -35,18 +37,25 @@ const PortfolioDetail: React.FC<PortfolioDetailProps> = ({ project, onClose }) =
         transition={{ duration: 0.2, ease: "easeOut" }}
       >
         {/* Link button */}
-        <button
-          // onClick={open} // Uncomment and implement if you have a link to open
-          className="absolute top-4 right-16 text-gray-400 bg-blue-100 rounded-3xl p-2 hover:text-white transition-colors"
-        >
-          <FaLink size={20} />
-        </button>
+        
+        {project.link && (
+          <a
+            href={project.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute top-4 right-16 text-blue-200 bg-[#1e2a47] rounded-3xl p-2 hover:bg-blue-300 hover:text-black transition-colors"
+          >
+            <FaLink size={20} />
+          </a>
+        )}
+
+
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 text-gray-400 bg-blue-100 rounded-3xl p-2 hover:text-white transition-colors"
+          className="absolute top-4 right-4 text-blue-200 bg-[#1e2a47] rounded-3xl p-2 hover:bg-blue-300 hover:text-black transition-colors"
         >
-          <X size={24} />
+          <X size={20} />
         </button>
 
         {/* Project Info */}
@@ -64,7 +73,19 @@ const PortfolioDetail: React.FC<PortfolioDetailProps> = ({ project, onClose }) =
           </div>
         </div>
 
-        {/* Image */}
+      {/* Image or Video */}
+      {project.image?.endsWith(".mp4") ? (
+        <motion.video
+          src={project.image}
+          className="rounded-xl mb-6 w-full object-cover"
+          autoPlay
+          loop
+          muted
+          playsInline
+          whileHover={{ scale: 1.02 }}
+          transition={{ duration: 0.2 }}
+        />
+      ) : (
         <motion.img
           src={project.image}
           alt={project.title}
@@ -72,6 +93,8 @@ const PortfolioDetail: React.FC<PortfolioDetailProps> = ({ project, onClose }) =
           whileHover={{ scale: 1.02 }}
           transition={{ duration: 0.2 }}
         />
+      )}
+
 
         {/* Description */}
         <h3 className="text-lg font-semibold mb-2">Summary</h3>

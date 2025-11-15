@@ -54,10 +54,10 @@ export default function HomePage() {
         
 
               {/* RIGHT COLUMN */}
-              <div className="py-8 xl:overflow-y-auto overflow-visible xl:h-screen h-auto">
+              <div className="xl:overflow-y-auto overflow-visible xl:h-screen h-auto">
 
                    {/* Portfolio Grid */}
-              <div className="sm:px-10 border-t border-gray-700 pt-14 xl:border-none">
+              <div className="sm:px-10 border-t border-gray-700 pt-10 xl:border-none">
 
                 <h2 className="text-xl font-bold text-white mb-1">Recent Projects</h2>
                 <p className="text-white mb-6 text-sm font-normal">Take a look at the stuff I've been working on recently.</p>
@@ -72,13 +72,14 @@ export default function HomePage() {
                         <PortfolioDetail
                           project={activeProject}
                           onClose={() => setActiveProject(null)}
+                          onOpen={() => window.open(activeProject.link, "_blank")}
                         />
                       )}
                     </AnimatePresence>
               </div>
                
                {/* Recent Blogs */}
-              <div className="border-t border-gray-700 mt-16 pt-14">
+              <div className="border-t border-gray-700 mt-12 pt-14">
                 <section className="">
                 <h2 className="text-xl sm:px-12 font-bold text-white mb-1">Recent Bookmarks</h2>
                 <p className="text-white px-4 sm:px-12 text-sm mb-6 font-normal">I enjoy browsing miscellaneous content on the internet that I believe would also appeal to my followers.</p>
