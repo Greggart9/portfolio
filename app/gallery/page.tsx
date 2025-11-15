@@ -5,7 +5,7 @@ import GalleryCard from "../components/galleryCard";
 
 const images = [
   "/image/img51.png",
-    "/image/img52.png",
+  "/image/img52.png",
   "/image/img53.png",
   "/image/img15.jpeg",
   "/image/img40.png",
