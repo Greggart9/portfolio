@@ -21,8 +21,8 @@ const page = () => {
           <p className="text-gray-300 xl:max-w-sm leading-8 mt-4">
             Greggart9  is originally from Nigeria, I am not just a Web developer but
             also a Designer and Creative thinker. With a background in building
-            websites,I blends functionality with modern design. After exploring different tools
-            and platforms, I found my niche in WordPress and frontend
+            websites, I blend functionality with modern design. After exploring different tools
+            and platforms, I found my niche in WordPress and Frontend
             technologies, crafting responsive websites that tell a story. Away
             from the screen, I enjoy exploring new tech trends, dabbling in
             graphic design, and finding inspiration in everyday life — always
