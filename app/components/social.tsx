@@ -3,6 +3,7 @@ import { IoLogoInstagram } from "react-icons/io";
 import { FaSpotify } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaUpwork } from "react-icons/fa6";
+import { GiStarShuriken } from "react-icons/gi";
 import { AiOutlineLinkedin } from "react-icons/ai";
 
 const Social = () => {
@@ -25,11 +26,11 @@ const Social = () => {
                     <AiOutlineLinkedin className='text-blue-700' size={20} />
                   </a>
                   <a
-                    href="https://x.com/Oluwad_amilare"
+                    href="https://contra.com/oluwadamilare_ogundare_evytuaxa/work"
                     target="_blank"
                     className=" hover:text-white py-2 px-8 rounded"
                   >
-                    <FaXTwitter className='text-blue-700' size={20} />
+                    <GiStarShuriken className='text-blue-700' size={20} />
                   </a>
                 </div>
     </div>

@@ -76,6 +76,7 @@ const page = () => {
             <li>Adobe Illustrator</li>
             <li>Adobe Photoshop</li>
             <li>Elementor</li>
+            <li>VScode</li>
             <li>Canva</li>
             <li>Figma</li>
             <li>Affinity</li>
