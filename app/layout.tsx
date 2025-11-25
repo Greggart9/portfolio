@@ -4,6 +4,7 @@ import "./globals.css";
 import Sidebar from "./components/sidebar";
 import MobileMenu from "./components/mobileMenu";
 import { Analytics } from "@vercel/analytics/next"
+import ScrollTopButton from "./components/scrollTopButton";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -45,6 +46,7 @@ export default function RootLayout({
         </div>
         
           {children}
+          <ScrollTopButton />
           <Analytics />
         </main>
       </body>
