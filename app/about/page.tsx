@@ -63,12 +63,23 @@ const page = () => {
         <div className="p-4 bg-gray-800 rounded-lg mt-6">
           <h3 className="font-semibold text-white ">Skills to Add:</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-gray-300">
-            <li>Web Development (React, Next.js, Node.js, HTML, CSS, JS)</li>
+            <li>Web Development (React, Next.js, Tailwind CSS, JS)</li>
             <li>WordPress / Elementor</li>
-            <li>Graphic Design (Canva, Illustrator, Figma)</li>
+            <li>Graphic Design</li>
             <li>NFT Art & Vector Illustration</li>
             <li>Social Media Graphics</li>
             <li>Virtual Assistance</li>
+          </ul>
+
+          <h3 className="font-semibold mt-4 text-white ">Tools:</h3>
+          <ul className="list-disc pl-6 mt-2 space-y-1 text-gray-300">
+            <li>Adobe Illustrator</li>
+            <li>Adobe Photoshop</li>
+            <li>Elementor</li>
+            <li>Canva</li>
+            <li>Figma</li>
+            <li>Affinity</li>
+            <li>Github</li>
           </ul>
         </div>
       </div>
