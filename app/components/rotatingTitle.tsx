@@ -2,7 +2,7 @@
 import { div } from "framer-motion/client";
 import React, { useState, useEffect } from "react";
 
-const titles = ["Frontend Developer", "Illustrator", "Graphics Designer", "Freelancer", "Virtual Assistant", "WordPress Designer"];
+const titles = ["Frontend Developer", "Illustrator", "Graphics Designer", "Freelancer", "Virtual Assistant", "WordPress Developer"];
 
 const RotatingTitle = () => {
   const [currentTitle, setCurrentTitle] = useState(titles[0]);

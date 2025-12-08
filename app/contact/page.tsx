@@ -11,21 +11,34 @@ const page = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [loading, setLoading] = useState(false);
   const [sent, setSent] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
+    setError(null);
 
-    const res = await fetch("/api/contact", {
-      method: "POST",
-      body: JSON.stringify(form),
-    });
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(form),
+      });
 
-    setLoading(false);
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data?.error || "Failed to send message.");
+      }
 
-    if (res.ok) {
       setSent(true);
       setForm({ name: "", email: "", message: "" });
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Something went wrong.";
+      setError(message);
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -104,6 +117,7 @@ const page = () => {
           </form>
 
           {sent && <p className="text-green-400 mt-4">Message sent successfully ✅</p>}
+          {error && <p className="text-red-400 mt-2">{error}</p>}
         </div>
 
         <div className='mt-15 flex justify-center'>
