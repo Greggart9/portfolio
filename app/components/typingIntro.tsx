@@ -11,7 +11,7 @@ const TypingIntro = () => {
           "", 500,
           "Graphic Designer", 2000,
           "", 500, // this causes a backspace effect
-          "WordPress Designer", 2000,
+          "WordPress Developer", 2000,
           "", 500,
           "Illustrator", 2000,
           "", 500,
