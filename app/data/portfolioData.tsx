@@ -140,6 +140,16 @@ const portfolioData = [
       description:
         " A well-structured media kit showcasing key information, visuals, and brand details in a clear and engaging format. Designed to highlight identity, services, and strengths, it provides everything needed for partners, clients, and collaborators to quickly understand the brand and its value.",
     },
+    {
+      id: 14,
+      title: "Blackberry Design",
+      category: "Graphic Design",
+      client: "Greggart9",
+      date: "Dec 27, 2025",
+      image: "/image/vid2.mp4",
+      description:
+        "Brand design focused on creating bold, cohesive visual identities that communicate personality, clarity, and impact across every touchpoint.",
+    },
 
     
 ]
