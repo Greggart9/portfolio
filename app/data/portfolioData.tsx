@@ -150,7 +150,47 @@ const portfolioData = [
       description:
         "Brand design focused on creating bold, cohesive visual identities that communicate personality, clarity, and impact across every touchpoint.",
     },
-
+    {
+      id: 15,
+      title: "Chog Design",
+      category: "Graphic Design",
+      client: "Greggart9",
+      date: "Nov 20, 2025",
+      image: "/image/vid3.mp4",
+      description:
+        "Short video showcasing dynamic brand design elements that highlight creativity and visual impact.",
+    },
+    {
+      id: 16,
+      title: "Fan Art",
+      category: "Illustration",
+      client: "Greggart9",
+      date: "Jan 4, 2025",
+      image: "/image/img63.png",
+      description:
+        "A fan art illustration inspired by the Azuki NFT project owned by a Crypto Guru @waleswoosh.",
+    },
+    {
+      id: 17,
+      title: "Logistics Icon Design",
+      category: "Vector Design",
+      client: "Greggart9",
+      date: "Dec 28, 2025",
+      image: "/image/img65.png",
+      description:
+        "A set of vector icons designed for logistics and transportation themes, emphasizing clarity and simplicity across every touchpoint.",
+    }
+    ,
+    {
+      id: 18,
+      title: "AI Icon Design",
+      category: "Vector Design",
+      client: "Greggart9",
+      date: "Jan 1, 2025",
+      image: "/image/img64.png",
+      description:
+        "A collection of AI-themed vector icons, crafted to represent various aspects of artificial intelligence with clean lines and modern aesthetics.",
+    },
     
 ]
 export default portfolioData

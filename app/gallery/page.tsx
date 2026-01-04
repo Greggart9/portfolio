@@ -4,6 +4,9 @@ import Masonry from "react-masonry-css";
 import GalleryCard from "../components/galleryCard";
 
 const images = [
+  "/image/img63.png",
+  "/image/img64.png",
+  "/image/img65.png",
     "/image/img62.png",
       "/image/img58.png",
         "/image/img59.png",
