@@ -19,7 +19,7 @@ const Social = () => {
                     <FaUpwork className='text-blue-700' size={20} />   
                   </a>
                   <a
-                    href="https://linkedin.com/in/oluwadamilare-ogundare-89aa75246"
+                    href="https://www.linkedin.com/in/oluwadamilaregreggart9/"
                     target="_blank"
                     className=" hover:text-white  py-2 px-8 rounded"
                   >
